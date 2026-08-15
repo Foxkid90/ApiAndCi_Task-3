@@ -1,0 +1,1 @@
+[![Java CI with Gradle](https://github.com/Foxkid90/ApiAndCi_Task-3/actions/workflows/gradle.yml/badge.svg)](https://github.com/Foxkid90/ApiAndCi_Task-3/actions/workflows/gradle.yml)
