@@ -25,8 +25,8 @@ public class PostmanEchoRequestTest {
                 .log()
                 .all()
                 .statusCode(200)
-                .body("movieName", equalTo("Бладшот"))
-                .body("genre", equalTo("Боевик"));
+                .body("data.movieName", equalTo("Бладшот"))
+                .body("data.genre", equalTo("Боевик"));
 
 
     }
